@@ -15,8 +15,7 @@ Put this statement in the pull request description, or add a signed
 `CONTRIBUTOR-AGREEMENT.md` next to your patch:
 
 ```
-I assign, irrevocably, the copyright in this contribution to waromn
-(waromn), under the terms of the project LICENSE.
+I assign, irrevocably, the copyright in this contribution to Omn (waromn), under the terms of the project LICENSE.
 Name / handle:
 Date:
 ```
@@ -24,7 +23,7 @@ Date:
 Softer option (no copyright assignment — only a broad license to the project):
 
 ```
-I grant waromn a perpetual, worldwide, royalty-free,
+I grant Omn (waromn) a perpetual, worldwide, royalty-free,
 irrevocable license to use, reproduce, modify and distribute this contribution
 under the project license and under commercial licenses.
 ```
