@@ -4,7 +4,7 @@ By submitting a contribution (patch, code, documentation, or other work) to this
 project, you confirm that:
 
 1. You are the author of this contribution, or you have the right to submit it.
-2. You irrevocably assign to waromn all copyright in this
+2. You irrevocably assign to Omn (waromn) all copyright in this
    contribution, including the right to relicense it under commercial and
    non-commercial terms, in whole or in part.
 3. The contribution is provided "as is", without warranty of any kind.

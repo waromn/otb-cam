@@ -65,6 +65,8 @@ cargo run --release -- finish --tolerance 0.15 --stepover 1.5 --range -5,310 --s
 
 Связаться / прислать PR: https://github.com/waromn/otb-cam
 
+© 2026 Omn (waromn)
+
 ---
 
 **English.** OTB (Open Tech Base / Humanity's Open Tech Base) is an experimental
