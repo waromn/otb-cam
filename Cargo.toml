@@ -1,0 +1,11 @@
+﻿[package]
+name = "brepcam_test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+BREP_cam = { path = "vendor/BREP_cam", features = ["parallel"] }
+
+# The crate is vendored so that any change we make to it is our own, separable
+# patch (see PATCHES.md); upstream stays
+# https://github.com/mmiscool/next.BREP.io_RUST_BREP_KERNEL at 0.28.0.
