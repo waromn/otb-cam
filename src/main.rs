@@ -29,7 +29,7 @@ use brep_cam::index::{ProjectionMode, TreeIndex, TreeOptions};
 use brep_cam::model::*;
 use brep_cam::{cycle_time, mesh, multiaxis, rotary, CutterProfile, FaceSource, MeshBuilder, MeshSnapshot, Tolerance, TriangleIndex};
 
-const STL_PATH: &str = r"C:\Users\omn\.dsh\mc\out\part-small.stl";
+const STL_PATH: &str = "part-small.stl";
 const SOLID: &str = "part-small";
 const UNROLLED_SOLID: &str = "part-unrolled";
 const AXIS: &str = "A"; // A rotates about X

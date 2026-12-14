@@ -72,3 +72,9 @@ cargo run --release -- finish --tolerance 0.15 --stepover 1.5 --range -5,310 --s
 LinuxCNC. Rust; geometry by BREP_cam 0.28 (vendored). License: MIT + contribute
 back modifications via pull request with irrevocable copyright assignment (see
 LICENSE). Experimental; test before machining.
+
+## Поддержать / Support
+
+- Крипта (BTC, ETH/USDT, USDT TRC-20, LTC): https://waromn.github.io/donate/
+- Зеркала: https://donate-waromn.netlify.app/ · https://donate-waromn.pages.dev/
+- Boosty / другие каналы — будут добавлены после регистрации.
