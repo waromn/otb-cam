@@ -21,6 +21,12 @@
 `--stock-to-leave`, `--passes`, `--flute-length`, `--to-nut`, `--threads`,
 `--sweep` (независимая проверка зарезов), `--gouge-check`.
 
+## Документация
+
+- [`docs/segment-selection-by-z-sign.md`](docs/segment-selection-by-z-sign.md) —
+  выбор участков по знаку Z: ближняя/дальняя ветвь, правило `Z = 0` (кончик на
+  оси, центр шара на радиусе R) и проверки drop/chord.
+
 ## Сборка
 
 ```bash
